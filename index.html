@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>傘享政大｜政大雨傘租借系統 Prototype</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <style>
+    body { min-height: 100vh; background: radial-gradient(900px 500px at 85% -5%, #d9e8f6 0%, transparent 60%), linear-gradient(180deg, #f3f7fb, #e8eef5); }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 56px 24px 48px; }
+    .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 52px; }
+    .logo { width: 46px; height: 46px; border-radius: 14px; background: var(--primary); color: var(--accent); display: grid; place-items: center; box-shadow: 0 8px 20px rgba(31,95,149,.3); }
+    .brand b { font-size: 19px; display: block; }
+    .brand small { color: var(--ink-3); font-size: 13px; }
+    .hero h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 900; letter-spacing: -.01em; line-height: 1.2; }
+    .hero h1 em { font-style: normal; color: var(--primary); }
+    .hero p { color: var(--ink-2); font-size: 17px; margin-top: 14px; max-width: 640px; }
+    .pills { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+    .pill { background: #fff; border: 1px solid var(--gray-200); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
+    .pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 44px; }
+    .entry { background: #fff; border-radius: 24px; padding: 28px; box-shadow: var(--shadow); border: 1px solid #fff; display: flex; flex-direction: column; gap: 14px; color: var(--ink); transition: transform .18s, box-shadow .18s; }
+    .entry:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .entry-ic { width: 56px; height: 56px; border-radius: 18px; display: grid; place-items: center; }
+    .entry h2 { font-size: 23px; }
+    .entry p { color: var(--ink-2); font-size: 15px; }
+    .entry ul { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 14px; display: grid; gap: 4px; }
+    .entry .go { margin-top: auto; font-weight: 700; color: var(--primary); display: inline-flex; align-items: center; gap: 6px; }
+    .tip { margin-top: 28px; background: rgba(255,255,255,.7); border: 1px dashed var(--gray-300); border-radius: 16px; padding: 16px 20px; font-size: 14px; color: var(--ink-2); display: flex; gap: 12px; align-items: flex-start; }
+    .tip b { color: var(--ink); }
+    footer { margin-top: 40px; color: var(--ink-3); font-size: 13px; text-align: center; }
+    @media (max-width: 760px) { .cards { grid-template-columns: 1fr; } .wrap { padding-top: 32px; } .brand { margin-bottom: 32px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <span class="logo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3a9 9 0 0 1 9 9H3a9 9 0 0 1 9-9Z"/><path d="M12 12v6.5a2.5 2.5 0 0 1-5 0"/></svg></span>
+      <span><b>傘享政大</b><small>政大雨傘租借系統</small></span>
+    </div>
+    <section class="hero">
+      <h1>下雨不用愁，<br><em>校園任一站</em>借傘還傘</h1>
+      <p>政大校園共享雨傘租借系統的可操作 Prototype。查詢站點與可借數量、掃碼借傘、依時間計費，並可在任一站點歸還。</p>
+      <div class="pills"><span class="pill"><i></i>校內 8 個站點</span><span class="pill"><i></i>時間計費・前 30 分鐘免費</span><span class="pill"><i></i>跨站歸還</span></div>
+    </section>
+    <div class="cards">
+      <a class="entry" href="app.html">
+        <span class="entry-ic" style="background:var(--accent-50);color:#a87400"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span>
+        <h2>使用者 App</h2>
+        <p>學生、教職員、短期訪客使用的手機 App。</p>
+        <ul><li>站點地圖、可借數量與空位</li><li>掃碼借傘、付款預授權、傘架解鎖</li><li>跨站還傘、計費與收據、租借紀錄</li></ul>
+        <span class="go">開啟 App →</span>
+      </a>
+      <a class="entry" href="admin.html">
+        <span class="entry-ic" style="background:var(--primary-50);color:var(--primary)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></span>
+        <h2>營運管理後台</h2>
+        <p>系統管理人員使用的電腦版後台。</p>
+        <ul><li>營運儀表板與報表</li><li>站點庫存、雨傘管理、調度建議</li><li>設備故障、雨傘維修、逾期與遺失</li></ul>
+        <span class="go">開啟後台 →</span>
+      </a>
+    </div>
+    <div class="tip">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" style="flex-shrink:0;margin-top:1px"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <div><b>展示建議：</b>用兩個瀏覽器分頁分別開啟 App 與後台，借還傘時後台的庫存與紀錄會即時連動。展示帳號：學生 <b>114306001</b>、教職員 <b>T10023</b>、訪客 <b>0912345678</b>、管理者 <b>admin / admin</b>。本系統為課堂 Prototype，資料只存在您的瀏覽器中，不含真實金流與設備。</div>
+    </div>
+    <footer>國立政治大學 系統分析與設計 第五組｜期末專題 Prototype</footer>
+  </div>
+</body>
+</html>
