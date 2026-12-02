@@ -46,10 +46,12 @@ docs/
   02_成本效益分析_簡報版.md          成本、收入、損益兩平、敏感度分析（含資料來源）
   03_測試與導入計畫.md               Test & Implementation Plans
   04_期末簡報內容與講稿.md           12/8 簡報架構、講稿、展示流程、Q&A
+  05_期末簡報_精簡版.md             15 分鐘口頭報告用的精簡版（13 頁投影片＋現場展示）
   screenshots/                      Prototype 截圖（可直接放進 PPT）
 diagrams/
   activity/         Activity Diagrams AD-01～AD-07（.drawio 原始檔＋.png）
   erd/              ERD（.drawio 原始檔＋.png）
+  slides/           簡報用精簡圖：借還傘核心流程、核心 ERD（.drawio＋.png）
 ```
 
 ## 修改圖表
