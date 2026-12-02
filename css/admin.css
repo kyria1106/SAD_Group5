@@ -144,7 +144,8 @@
 .down .mini-slots i.f { background: var(--gray-400); }
 .stp-eq { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; color: var(--ink-2); padding: 10px 0; border-top: 1px solid var(--gray-100); }
 .stp-eq span:first-child { display: inline-flex; align-items: center; gap: 5px; }
-.stp-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.stp-actions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+.stp-actions .btn { min-width: 0; padding: 0 8px; white-space: nowrap; }
 
 /* 調度 */
 .sug { border: 1px solid var(--gray-200); border-radius: 14px; padding: 14px; margin-bottom: 10px; display: grid; gap: 8px; }
@@ -195,3 +196,15 @@
   .login-wrap { grid-template-columns: 1fr; }
   .login-art { display: none; }
 }
+/* 手機（≤ 600px） */
+@media (max-width: 600px) {
+  .station-cards { grid-template-columns: 1fr; }
+  .a-top h1 { font-size: 20px; }
+  .a-top-right { flex-wrap: wrap; gap: 10px; }
+  .tabs { overflow-x: auto; }
+  .tab-a { white-space: nowrap; flex-shrink: 0; }
+  .search { min-width: 0; width: 100%; }
+  .toolbar > * { max-width: 100%; }
+  .bars { gap: 6px; }
+}
+

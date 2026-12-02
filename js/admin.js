@@ -172,8 +172,8 @@ function viewDashboard() {
 
     <section class="panel">
       <div class="panel-head"><h2>最新借還動態</h2><a href="#/rentals" class="small">全部紀錄 →</a></div>
-      <table class="tbl"><thead><tr><th>租借編號</th><th>使用者</th><th>雨傘</th><th>借出 → 歸還</th><th>借出時間</th><th>費用</th><th>狀態</th></tr></thead>
-      <tbody>${recent.map(rentalRow).join('')}</tbody></table>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>租借編號</th><th>使用者</th><th>雨傘</th><th>借出 → 歸還</th><th>借出時間</th><th>費用</th><th>狀態</th></tr></thead>
+      <tbody>${recent.map(rentalRow).join('')}</tbody></table></div>
     </section>
   </div>`;
   bindTop();
@@ -309,8 +309,8 @@ function viewDispatch() {
     </div>
     <section class="panel">
       <div class="panel-head"><h2>調度紀錄</h2></div>
-      <table class="tbl"><thead><tr><th>調度編號</th><th>來源</th><th>目的</th><th>數量</th><th>執行人員</th><th>時間</th></tr></thead>
-      <tbody>${hist.map(d => `<tr><td class="num">${d.dispatch_id}</td><td>${sName(d.from_station_id)}</td><td>${sName(d.to_station_id)}</td><td class="num">${d.quantity} 把</td><td>${DB.admins.find(a => a.admin_id === d.admin_id).name}</td><td class="num">${formatDateTime(d.created_at)}</td></tr>`).join('')}</tbody></table>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>調度編號</th><th>來源</th><th>目的</th><th>數量</th><th>執行人員</th><th>時間</th></tr></thead>
+      <tbody>${hist.map(d => `<tr><td class="num">${d.dispatch_id}</td><td>${sName(d.from_station_id)}</td><td>${sName(d.to_station_id)}</td><td class="num">${d.quantity} 把</td><td>${DB.admins.find(a => a.admin_id === d.admin_id).name}</td><td class="num">${formatDateTime(d.created_at)}</td></tr>`).join('')}</tbody></table></div>
     </section>
   </div>`;
   bindTop();
@@ -428,8 +428,8 @@ function viewRates() {
     </div>
     <section class="panel">
       <div class="panel-head"><h2>費率版本紀錄</h2></div>
-      <table class="tbl"><thead><tr><th>費率代號</th><th>身分</th><th>版本</th><th>免費</th><th>每小時</th><th>每日上限</th><th>預授權</th><th>狀態</th></tr></thead>
-      <tbody>${DB.ratePlans.map(p => `<tr><td class="num">${p.plan_id}</td><td>${LABELS.userType[p.user_type]}</td><td class="num">v${p.version}</td><td class="num">${p.free_minutes} 分</td><td class="num">$${p.hourly_rate}</td><td class="num">$${p.daily_cap}</td><td class="num">$${p.preauth_amount}</td><td>${p.is_active ? '<span class="tag tag-success">使用中</span>' : '<span class="tag tag-gray">舊版（僅適用既有租借）</span>'}</td></tr>`).join('')}</tbody></table>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>費率代號</th><th>身分</th><th>版本</th><th>免費</th><th>每小時</th><th>每日上限</th><th>預授權</th><th>狀態</th></tr></thead>
+      <tbody>${DB.ratePlans.map(p => `<tr><td class="num">${p.plan_id}</td><td>${LABELS.userType[p.user_type]}</td><td class="num">v${p.version}</td><td class="num">${p.free_minutes} 分</td><td class="num">$${p.hourly_rate}</td><td class="num">$${p.daily_cap}</td><td class="num">$${p.preauth_amount}</td><td>${p.is_active ? '<span class="tag tag-success">使用中</span>' : '<span class="tag tag-gray">舊版（僅適用既有租借）</span>'}</td></tr>`).join('')}</tbody></table></div>
     </section>
   </div>`;
   bindTop();
